@@ -40,8 +40,8 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^7.4.13",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
     "astro-seo": "^1.2.0",
     "sharp": "^0.35.5"
   },
